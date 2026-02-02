@@ -1,0 +1,10 @@
+/* Override logo size */
+.nav-logo {
+  height: 2.25rem !important; /* 36px */
+  max-height: 2.25rem !important;
+}
+
+/* Add light gray border to images */
+img.rounded-xl {
+  border: 1px solid #d1d5db;
+}
